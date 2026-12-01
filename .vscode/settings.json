@@ -1,0 +1,11 @@
+
+{
+    "liveSassCompile.settings.formats": [
+        {
+            "format": "expanded",
+            "extensionName": ".css",
+            "savePath": "/lab_3/css"
+        }
+    ],
+    "liveSassCompile.settings.generateMap": false
+}
