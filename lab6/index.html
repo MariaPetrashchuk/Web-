@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Акустична варта</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Акустична варта</h1>
+        <p>Система моніторингу рівня шуму міста Львова</p>
+    </header>
+
+    <main>
+
+        <section class="monitoring">
+            <h2>Поточний моніторинг</h2>
+            <p>
+                Система відображає рівень шуму
+                в різних районах міста.
+            </p>
+        </section>
+
+        <section class="active-sensors">
+
+            <h2>Активні сенсори</h2>
+
+            <div class="sensor-filters">
+
+                <label>
+                    Район
+                    <select id="district-filter">
+                        <option value="all">Усі райони</option>
+                        <option value="Галицький">Галицький</option>
+                        <option value="Франківський">Франківський</option>
+                        <option value="Шевченківський">Шевченківський</option>
+                    </select>
+                </label>
+
+                <label>
+                    <input type="checkbox" id="critical-filter">
+                    Тільки критичні
+                </label>
+
+            </div>
+
+            <div class="sensor-list"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Акустична варта | Лабораторна робота №6</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
