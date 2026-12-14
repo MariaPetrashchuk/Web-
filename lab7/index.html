@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Акустична варта</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Акустична варта</h1>
+        <p>Система моніторингу рівня шуму міста Львова</p>
+    </header>
+
+    <main>
+
+        <section class="monitoring">
+            <h2>Поточний моніторинг</h2>
+            <p>
+                Дані сенсорів автоматично
+                завантажуються із зовнішнього API.
+            </p>
+        </section>
+
+        <section class="sensors">
+
+            <h2>Активні сенсори</h2>
+
+            <p id="message">Завантаження даних...</p>
+
+            <div id="sensors-list"
+                 class="sensors__list">
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Акустична варта | Лабораторна робота №7</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
