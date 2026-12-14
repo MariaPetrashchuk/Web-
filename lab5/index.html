@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Акустична варта</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Акустична варта</h1>
+        <p>Система моніторингу рівня шуму міста Львова</p>
+    </header>
+
+    <main>
+        <h2>Статистика моніторингу</h2>
+
+        <section class="statistics">
+            <div class="stat">
+                <h3>Кількість датчиків</h3>
+                <p id="total">0</p>
+            </div>
+
+            <div class="stat">
+                <h3>Середній рівень шуму</h3>
+                <p id="average">0</p>
+            </div>
+
+            <div class="stat">
+                <h3>Критичні датчики</h3>
+                <p id="critical">0</p>
+            </div>
+        </section>
+
+        <h2>Фільтрація датчиків</h2>
+
+        <select id="district">
+            <option value="all">Усі райони</option>
+            <option value="Галицький">Галицький</option>
+            <option value="Франківський">Франківський</option>
+            <option value="Шевченківський">Шевченківський</option>
+        </select>
+
+        <button id="criticalBtn">Критичні датчики</button>
+        <button id="allBtn">Показати всі</button>
+
+        <h2>Датчики шуму</h2>
+
+        <section id="sensors" class="sensors"></section>
+
+        <h2>Додати вимірювання</h2>
+
+        <form id="measurementForm">
+            <input type="text" id="sensorId"
+                   placeholder="ID датчика (NS-01)" required>
+
+            <input type="number" id="noiseValue"
+                   placeholder="Рівень шуму" min="0"
+                   max="200" step="any" required>
+
+            <button type="submit">Оновити</button>
+        </form>
+
+        <p id="message"></p>
+    </main>
+
+    <footer>
+        <p>Акустична варта | Лабораторна робота №5</p>
+    </footer>
+
+    <script type="module" src="./js/app.js"></script>
+
+</body>
+</html>
