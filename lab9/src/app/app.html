@@ -1,0 +1,100 @@
+<header>
+    <h1>Акустична варта</h1>
+    <p>Система моніторингу рівня шуму міста Львова</p>
+</header>
+
+<main class="container">
+
+    <section class="monitoring">
+        <h2>Керування датчиками</h2>
+        <p>Angular-застосунок для моніторингу міського шуму.</p>
+    </section>
+
+    <section class="sensor-form">
+
+        <h2>Додати датчик</h2>
+
+        <input
+            type="text"
+            placeholder="Назва датчика"
+            [(ngModel)]="newName"
+        />
+
+        <input
+            type="text"
+            placeholder="Район"
+            [(ngModel)]="newDistrict"
+        />
+
+        <input
+            type="number"
+            min="0"
+            placeholder="Рівень шуму, дБ"
+            [(ngModel)]="newNoiseLevel"
+        />
+
+        <button type="button" (click)="addSensor()">
+            Додати датчик
+        </button>
+
+    </section>
+
+    <h2>Список датчиків</h2>
+
+    <p>Загальна кількість: {{ sensors.length }}</p>
+
+    <section class="sensor-list">
+
+        @for (sensor of sensors; track sensor.id) {
+
+            <article
+                class="sensor-card"
+                [class.inactive]="sensor.status === 'inactive'"
+            >
+
+                <h3>{{ sensor.name }}</h3>
+
+                <p>Район: {{ sensor.district }}</p>
+
+                <p class="noise-level">
+                    {{ sensor.noiseLevel }} дБ
+                </p>
+
+                <p class="status">
+                    Статус: {{ sensor.status }}
+                </p>
+
+                <div class="actions">
+
+                    <button
+                        type="button"
+                        (click)="toggleStatus(sensor.id)"
+                    >
+                        Змінити статус
+                    </button>
+
+                    <button
+                        type="button"
+                        class="delete-button"
+                        (click)="deleteSensor(sensor.id)"
+                    >
+                        Видалити
+                    </button>
+
+                </div>
+
+            </article>
+
+        } @empty {
+
+            <p>Датчиків поки немає.</p>
+
+        }
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Акустична варта | Лабораторна робота №9</p>
+</footer>
